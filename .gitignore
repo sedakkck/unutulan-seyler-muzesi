@@ -1,0 +1,12 @@
+# Gizli yapılandırma
+.env
+.env.*
+
+# Gerçek kullanıcıların yüklediği fotoğraflar (örnek fotoğraflar depoda kalır, aşağıdaki satırı ihtiyaca göre aç)
+# uploads/*
+!uploads/.htaccess
+
+# Editör ve işletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
