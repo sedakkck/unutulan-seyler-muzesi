@@ -1,5 +1,4 @@
-# Bu klasördeki JSON dosyalarına tarayıcıdan erişimi tamamen kapatır.
-# PHP dosyaları diskten okuduğu için etkilenmez.
+
 <IfModule mod_authz_core.c>
   Require all denied
 </IfModule>
