@@ -1,0 +1,40 @@
+[
+    {
+        "id": "u_demo000001",
+        "username": "demo",
+        "email": "demo@ornek.com",
+        "password_hash": "$2y$10$GBs.gaGNZzICQTaVDCj4Befqjv4eqGig59yJuOm3wRuAPqtP/ggLe",
+        "created_at": "2026-12-01 10:00:00",
+        "role": "admin",
+        "bio": "",
+        "avatar": "uploads/9d3fba437962d5d8e880619aa01e048e.jpg"
+    },
+    {
+        "id": "u_80505acf50ef",
+        "username": "Zehra",
+        "email": "Zehra@ornek.com",
+        "password_hash": "$2y$10$GBs.gaGNZzICQTaVDCj4Befqjv4eqGig59yJuOm3wRuAPqtP/ggLe",
+        "created_at": "2026-12-02 10:00:00"
+    },
+    {
+        "id": "u_e91e877b9947",
+        "username": "Melike",
+        "email": "melike@ornek.com",
+        "password_hash": "$2y$10$GBs.gaGNZzICQTaVDCj4Befqjv4eqGig59yJuOm3wRuAPqtP/ggLe",
+        "created_at": "2026-12-02 10:00:00"
+    },
+    {
+        "id": "u_d8404f363096",
+        "username": "Selda",
+        "email": "selda@ornek.com",
+        "password_hash": "$2y$10$GBs.gaGNZzICQTaVDCj4Befqjv4eqGig59yJuOm3wRuAPqtP/ggLe",
+        "created_at": "2026-12-02 10:00:00"
+    },
+    {
+        "id": "u_042f9a4ef82b",
+        "username": "Nisa",
+        "email": "can@ornek.com",
+        "password_hash": "$2y$10$GBs.gaGNZzICQTaVDCj4Befqjv4eqGig59yJuOm3wRuAPqtP/ggLe",
+        "created_at": "2026-12-02 10:00:00"
+    }
+]
